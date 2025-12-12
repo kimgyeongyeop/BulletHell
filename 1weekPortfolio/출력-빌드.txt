@@ -1,0 +1,28 @@
+﻿1>------ 빌드 시작: 프로젝트: windowAPI, 구성: Debug x64 ------
+1>Player.cpp
+1>c:\users\kgy2\downloads\1주일 준포폴(김경엽) 12.11\1주일 준포폴(김경엽) 12.13(최종)123\player.h(4): warning C4005: 'PI': 매크로 재정의
+1>c:\users\kgy2\downloads\1주일 준포폴(김경엽) 12.11\1주일 준포폴(김경엽) 12.13(최종)123\utils.h(2): note: 'PI'의 이전 정의를 참조하십시오.
+1>c:\users\kgy2\downloads\1주일 준포폴(김경엽) 12.11\1주일 준포폴(김경엽) 12.13(최종)123\player.cpp(111): warning C4244: '인수': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+1>c:\users\kgy2\downloads\1주일 준포폴(김경엽) 12.11\1주일 준포폴(김경엽) 12.13(최종)123\player.cpp(110): warning C4244: '인수': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+1>c:\users\kgy2\downloads\1주일 준포폴(김경엽) 12.11\1주일 준포폴(김경엽) 12.13(최종)123\player.cpp(154): warning C4244: '인수': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+1>c:\users\kgy2\downloads\1주일 준포폴(김경엽) 12.11\1주일 준포폴(김경엽) 12.13(최종)123\player.cpp(160): warning C4244: '인수': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+1>c:\users\kgy2\downloads\1주일 준포폴(김경엽) 12.11\1주일 준포폴(김경엽) 12.13(최종)123\player.cpp(163): warning C4244: '인수': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+1>c:\users\kgy2\downloads\1주일 준포폴(김경엽) 12.11\1주일 준포폴(김경엽) 12.13(최종)123\player.cpp(168): warning C4244: '인수': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+1>c:\users\kgy2\downloads\1주일 준포폴(김경엽) 12.11\1주일 준포폴(김경엽) 12.13(최종)123\player.cpp(295): warning C4305: '인수': 'double'에서 'float'(으)로 잘립니다.
+1>c:\users\kgy2\downloads\1주일 준포폴(김경엽) 12.11\1주일 준포폴(김경엽) 12.13(최종)123\player.cpp(297): warning C4305: '인수': 'double'에서 'float'(으)로 잘립니다.
+1>c:\users\kgy2\downloads\1주일 준포폴(김경엽) 12.11\1주일 준포폴(김경엽) 12.13(최종)123\player.cpp(548): warning C4244: '인수': 'LONG'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+1>c:\users\kgy2\downloads\1주일 준포폴(김경엽) 12.11\1주일 준포폴(김경엽) 12.13(최종)123\player.cpp(549): warning C4244: '인수': 'LONG'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+1>c:\users\kgy2\downloads\1주일 준포폴(김경엽) 12.11\1주일 준포폴(김경엽) 12.13(최종)123\player.cpp(599): warning C4244: '인수': 'LONG'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+1>c:\users\kgy2\downloads\1주일 준포폴(김경엽) 12.11\1주일 준포폴(김경엽) 12.13(최종)123\player.cpp(600): warning C4244: '인수': 'LONG'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+1>c:\users\kgy2\downloads\1주일 준포폴(김경엽) 12.11\1주일 준포폴(김경엽) 12.13(최종)123\player.cpp(662): warning C4244: '인수': 'LONG'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+1>c:\users\kgy2\downloads\1주일 준포폴(김경엽) 12.11\1주일 준포폴(김경엽) 12.13(최종)123\player.cpp(663): warning C4244: '인수': 'LONG'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+1>c:\users\kgy2\downloads\1주일 준포폴(김경엽) 12.11\1주일 준포폴(김경엽) 12.13(최종)123\player.cpp(811): warning C4244: '초기화 중': 'LONG'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+1>c:\users\kgy2\downloads\1주일 준포폴(김경엽) 12.11\1주일 준포폴(김경엽) 12.13(최종)123\player.cpp(813): warning C4244: '초기화 중': 'LONG'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+1>c:\users\kgy2\downloads\1주일 준포폴(김경엽) 12.11\1주일 준포폴(김경엽) 12.13(최종)123\player.cpp(814): warning C4244: '초기화 중': 'LONG'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+1>c:\users\kgy2\downloads\1주일 준포폴(김경엽) 12.11\1주일 준포폴(김경엽) 12.13(최종)123\player.cpp(815): warning C4244: '초기화 중': 'LONG'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+1>c:\users\kgy2\downloads\1주일 준포폴(김경엽) 12.11\1주일 준포폴(김경엽) 12.13(최종)123\player.cpp(817): warning C4244: '초기화 중': 'LONG'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+1>c:\users\kgy2\downloads\1주일 준포폴(김경엽) 12.11\1주일 준포폴(김경엽) 12.13(최종)123\player.cpp(836): warning C4244: '인수': 'LONG'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+1>c:\users\kgy2\downloads\1주일 준포폴(김경엽) 12.11\1주일 준포폴(김경엽) 12.13(최종)123\player.cpp(837): warning C4244: '인수': 'LONG'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+1>windowAPI.vcxproj -> C:\Users\KGY2\Downloads\1주일 준포폴(김경엽) 12.11\1주일 준포폴(김경엽) 12.13(최종)123\x64\Debug\windowAPI.exe
+1>"windowAPI.vcxproj" 프로젝트를 빌드했습니다.
+========== 빌드: 성공 1, 실패 0, 최신 0, 생략 0 ==========
